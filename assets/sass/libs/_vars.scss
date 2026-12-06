@@ -1,0 +1,49 @@
+// Misc.
+	$misc: (
+		z-index-base:		10000,
+		max-features:		20,
+		max-sidebar-links:	20
+	);
+
+// Duration.
+	$duration: (
+		transition:			0.2s,
+		activation:			1s
+	);
+
+// Size.
+	$size: (
+		border-radius:		0.25em,
+		border-width:		1px,
+		element-height:		2.75em,
+		element-margin:		2em,
+		sidebar-width:		18em,
+		sidebar-height:		3.5em,	// when <=large is active
+		inner-width:		75em
+	);
+
+// Font.
+	$font: (
+		family:				(Arial, Helvetica, sans-serif),
+		family-fixed:		('Courier New', monospace),
+		weight:				normal,
+		weight-bold:		bold,
+		kerning-alt:		0.25em
+	);
+
+// Palette.
+	$palette: (
+		bg:					#0f1012,
+		bg-alt:				#090a0b,
+		fg:					rgba(255,255,255,0.68),
+		fg-bold:			#ffffff,
+		fg-light:			rgba(255,255,255,0.42),
+		border:				rgba(255,255,255,0.16),
+		border-bg:			rgba(255,255,255,0.06),
+		accent1:			#1a1b1e,
+		accent1-alt:		#111214,
+		accent2:			#2d3035,
+		accent2-alt:		#202226,
+		accent3:			#565b62,
+		accent3-alt:		#3c4046
+	);

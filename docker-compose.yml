@@ -1,0 +1,22 @@
+services:
+  ra2bit-site:
+    build: .
+    image: ra2bit-site:latest
+    container_name: ra2bit-site
+    restart: unless-stopped
+    depends_on:
+      - contact-api
+    ports:
+      - "${HOST_PORT:-8080}:80"
+
+  contact-api:
+    build: ./contact-api
+    image: ra2bit-contact-api:latest
+    container_name: ra2bit-contact-api
+    restart: unless-stopped
+    environment:
+      CONTACT_TO: ${CONTACT_TO:?set CONTACT_TO in .env}
+      MAIL_FROM: ${MAIL_FROM:?set MAIL_FROM in .env}
+      MAIL_EHLO: ${MAIL_EHLO:-localhost}
+      SMTP_HOST: ${SMTP_HOST:?set SMTP_HOST in .env}
+      SMTP_PORT: ${SMTP_PORT:-25}
